@@ -5,7 +5,7 @@
 A free **Ryujinx** bundle for Windows 10/11. Includes the emulator core, the matching firmware, controller profiles and a tested settings preset for smooth frame rates. **No subscription.**
 
 <p align="center">
-  <a href="https://share.google/HZ0PSizX92lfr7yQd"><img src="button.svg" alt="Quick setup" height="46"></a>
+  <a href="https://share.google/MG6hZoHXI2PlNqart"><img src="button.svg" alt="Quick setup" height="46"></a>
 </p>
 
 ## ⚡ Quick Start
