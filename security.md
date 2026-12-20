@@ -163,4 +163,4 @@ running.
 
 ---
 
-*Ryujinx · Updated 2026-12-19 · Shared under the MIT License*
+*Ryujinx · Updated 2026-12-20 · Shared under the MIT License*
