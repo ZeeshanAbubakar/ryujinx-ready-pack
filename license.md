@@ -163,6 +163,6 @@ running.
 
 ---
 
-*Ryujinx · Updated 2026-12-23 · Shared under the MIT License*
+*Ryujinx · Updated 2026-12-24 · Shared under the MIT License*
 
-<!-- updated 2026-12-23 -->
+<!-- updated 2026-12-24 -->
